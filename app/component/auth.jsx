@@ -19,6 +19,7 @@ import { FcGoogle } from "react-icons/fc";
 import { toast } from "react-toastify";
 // firebase
 import { auth, provider } from "@/components/firebase";
+
 import {
   createUserWithEmailAndPassword,
   signInWithEmailAndPassword,
