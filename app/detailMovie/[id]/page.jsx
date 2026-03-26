@@ -13,6 +13,7 @@ import { doc, setDoc, deleteDoc, getDoc } from "firebase/firestore";
 import { db, auth } from "@/components/firebase";
 import { onAuthStateChanged } from "firebase/auth";
 import { toast } from "react-toastify";
+import { Spinner } from "@/components/ui/spinner"
 
 export default function MovieDetailPage() {
   const { id } = useParams();
@@ -107,7 +108,7 @@ export default function MovieDetailPage() {
   if (loading) {
     return (
       <div className="min-h-screen flex items-center justify-center text-lg font-semibold text-neutral-600">
-        Memuat Movie...
+        <Spinner />
       </div>
     );
   }

@@ -35,7 +35,7 @@ import {
 import { useRouter } from "next/navigation";
 import { useEffect } from "react";
 import { ProfilMenu } from "./profilMenu";
-import { Spinner } from "@/components/ui/spinner";
+import { Spinner } from "@/components/ui/spinner-animasi";
 
 export default function Auth() {
   const router = useRouter();
